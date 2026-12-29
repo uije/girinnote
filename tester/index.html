@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta property="og:title" content="기린노트 테스터 안내"><meta property="og:description" content="링크 두 개를 차례로 눌러 앱을 설치해요"><title>기린노트 테스터 안내</title><style>
+:root{color-scheme:light}
+body{margin:0;background:#FFF7E6;color:#4A2F20;font:16px/1.7 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.35}h2{font-size:20px;margin:40px 0 8px}
+a{color:#8A5626}li{margin:4px 0}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;background:#FFFDF7}
+th,td{border:1px solid #E8D9B8;padding:8px 10px;text-align:left;vertical-align:top}th{background:#FAE3A5}
+th:first-child,td:first-child{min-width:4.5em}
+
+.b{display:block;background:#4A2F20;color:#FFF7E6;font-size:18px;font-weight:700;text-align:center;text-decoration:none;padding:16px;border-radius:14px;margin:16px 0}
+#out{background:#FAE3A5;border-radius:14px;padding:4px 16px;margin-bottom:24px}
+</style></head><body><main>
+<div id="out" hidden><p><strong>크롬에서 열어 주세요.</strong> 여기서는 Google 로그인이 안 될 수 있어요.</p>
+<a class="b" id="go" href="#">크롬에서 열기</a>
+<p>안 열리면 화면의 메뉴에서 「다른 브라우저로 열기」를 눌러 주세요.</p></div>
+<script>
+(function(){
+var ua=navigator.userAgent,kakao=/KAKAOTALK/i.test(ua),android=/Android/i.test(ua);
+if(!kakao&&!/; wv\)|NAVER\(inapp|Instagram|FBAN|FBAV|Line\//i.test(ua))return;
+var here=location.href.split("#")[0],ext="kakaotalk://web/openExternal?url="+encodeURIComponent(here);
+document.getElementById("out").hidden=false;
+var go=document.getElementById("go");
+if(android)go.href="intent://"+here.replace(/^https?:\/\//,"")+"#Intent;scheme=https;package=com.android.chrome;end";
+else if(kakao)go.href=ext;
+else go.hidden=true;
+// 다 읽기 전에 넘기면 아래 글이 비어 버린다
+if(kakao)addEventListener("load",function(){setTimeout(function(){location.href=ext},300)});
+})();
+</script>
+<h1>기린노트 테스터 안내</h1>
+<p>「기린노트」는 하루에 있었던 일을 적으면 기린이 그때의 느낌과 소중한 마음을 찾도록 도와주는 앱이에요. 구글 플레이에 앱을 내려면 12명 이상이 14일 동안 테스트에 참여해야 해서 도움이 필요해요.</p>
+<p>안드로이드 폰이면 돼요. 아이폰에서는 쓸 수 없어요.</p>
+<h2>1단계. 테스터 그룹 참여하기</h2>
+<p>먼저 해야 2단계가 열려요. 플레이 스토어에서 쓰는 Google 계정으로 해 주세요.</p>
+<a class="b" href="https://groups.google.com/g/girinnote-testers">그룹 참여 페이지 열기</a>
+<p>「그룹 참여」를 누르고, 창이 뜨면 「그룹 참여」를 한 번 더 눌러요.</p>
+<p>「이 콘텐츠에 액세스할 권한이 없습니다」라고 나와도 괜찮아요. 참여한 직후까지 보일 수 있어요.</p>
+<h2>2단계. 앱 설치하기</h2>
+<p>1단계와 같은 Google 계정으로 해 주세요.</p>
+<a class="b" href="https://play.google.com/apps/testing/com.zettafantasy.girinnote">테스트 참여 페이지 열기</a>
+<ol><li>「테스터 되기」를 눌러요. 영어로 나오면 「Become a tester」예요.</li><li>이어서 나오는 링크로 플레이 스토어에 가서 앱을 설치해요. 앱이 안 보이면 조금 뒤에 다시 열어 주세요.</li><li>앱을 열고 「기린 데려오기」를 눌러요. 약 2.5GB를 받으니 와이파이에서 해 주세요.</li></ol>
+<p>메모리가 8GB보다 작은 폰에서는 기린과 대화할 수 없고, 카드로 짧게 쓰기만 할 수 있어요. 그래도 참여하실 수 있어요.</p>
+<h2>부탁드려요</h2>
+<ul><li>14일 동안 앱을 지우거나 테스트에서 나가지 말아 주세요. 매일 쓰지 않아도 괜찮아요.</li><li>며칠에 한 번이라도 써 보고 불편한 점을 앱의 「문의」로 알려 주세요.</li></ul>
+<h2>개인정보</h2>
+<ul><li>그룹에 참여하면 저에게 Google 계정의 이메일 주소가 보여요. 다른 참여자에게는 보이지 않아요. 테스트에만 쓰고, 끝나면 그룹을 지울게요.</li><li>노트와 대화는 폰에만 저장돼요. 문의나 신고에 직접 골라 보내지 않으면 저도 볼 수 없어요.</li></ul>
+<p>잘 안 되면 저에게 바로 연락해 주세요.</p>
+</main></body></html>
